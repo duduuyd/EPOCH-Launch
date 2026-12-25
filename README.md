@@ -1,6 +1,18 @@
+<div align="center">
+
+<img src="docs/logo.png" width="116" alt="EPOCH Launch">
+
 # EPOCH Launch
 
-Android 上的《我的世界》Java 版启动器。在你手机上把 JVM 真正拉起来，运行 26.2 的 `client.jar`。
+**《我的世界》Java 版 · 安卓启动器**<br>
+在手机上把 JVM 真正拉起来，跑 26.2 的 `client.jar`
+
+<img src="https://img.shields.io/github/v/release/duduuyd/EPOCH-Launch?color=8C4A30&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&style=flat-square" alt="release">
+<img src="https://img.shields.io/github/downloads/duduuyd/EPOCH-Launch/total?color=8C4A30&label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&style=flat-square" alt="downloads">
+<img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Android-8C4A30?style=flat-square" alt="android">
+<img src="https://img.shields.io/badge/%E4%BB%B7%E6%A0%BC-%E5%85%8D%E8%B4%B9%20%C2%B7%20%E6%97%A0%E5%B9%BF%E5%91%8A-8C4A30?style=flat-square" alt="free">
+
+</div>
 
 > 本仓库**只发布安装包，不包含源代码**。源码不公开，请勿在别处寻找所谓的「EPOCH 源码」。
 
